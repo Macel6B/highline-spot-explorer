@@ -1,0 +1,77 @@
+{ "spots" : [
+    
+    {
+        
+        "name" : "spot1",
+        "url" : "http://codingfaculty.com"
+
+        
+    },
+    
+    {
+        
+        "name" : "spot2",
+        "url" : "http://codingfaculty.com"
+
+        
+    },
+    
+    
+     {
+        
+        "name" : "spot3",
+        "url" : "http://codingfaculty.com"
+
+        
+    },
+    
+    
+     {
+        
+        "name" : "spot4",
+        "url" : "http://codingfaculty.com"
+
+        
+    },
+    
+    {
+        
+        "name" : "spot5",
+        "url" : "http://codingfaculty.com"
+
+        
+    },
+    
+    
+    {
+        
+        "name" : "spot6",
+        "url" : "http://codingfaculty.com"
+
+        
+    },
+    
+    {
+        
+        "name" : "spot7",
+        "url" : "http://codingfaculty.com"
+
+        
+    },
+    
+    
+     {
+        
+        "name" : "spot8",
+        "url" : "http://codingfaculty.com"
+
+        
+    }
+    
+    
+    
+    
+]
+    
+    
+}

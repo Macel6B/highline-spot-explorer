@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/thumbnail-gallery.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="controls">
+            <a href="#" class="left carousel-control" id="prev">
+                <span class="glyphicon glyphicon-chevron-left"></span>
+            </a>
+            
+            <a href="#" class="right carousel-control" id="next">
+                <span class="glyphicon glyphicon-chevron-right"></span>
+            </a>
+            
+        </div>
+
+        <div class="spotimages"></div>
+        
+        <script id="spotimagestemplate" type="text/template">
+
+            {{#spots}}
+                <div>
+                    <img src="images/{{name}}.jpg" alt="outdoor image">
+                </div>
+            {{/spots}}
+
+        </script>
+
+    </div>
+    
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.cycle/3.0.3/jquery.cycle.all.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mustache.js/2.3.0/mustache.min.js"></script>
+<script src="script.js"></script>
+
+
+</body>
+</html>
